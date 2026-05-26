@@ -2,6 +2,11 @@
 
 An intelligent **Fact-Checking Web Application** that automatically extracts and verifies claims from PDF documents using advanced AI and real-time web search.
 
+## 🚀 Try the live app now!
+🌐 Live Demo:
+[Fact-Check AI Demo](https://fact-checking-web-app-wjiwwufmgna7vutc4yzf5d.streamlit.app/)
+
+
 ## ✨ Features
 
 - 📄 **PDF Upload & Processing** - Upload any PDF document for analysis
@@ -51,7 +56,6 @@ cp .env.example .env
 streamlit run app.py
 ```
 
-The app will open at: `http://localhost:8501`
 
 ## 🔑 API Keys Required
 
